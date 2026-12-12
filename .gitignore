@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+feats*/
+runs*/
+*.pt
+*.ckpt
+Lumiere_dataset/
+MU-Glioma-Post/

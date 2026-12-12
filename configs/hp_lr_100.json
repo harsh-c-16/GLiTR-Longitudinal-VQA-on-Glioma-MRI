@@ -1,0 +1,66 @@
+{
+ "lumiere": {
+  "fold1": {
+   "lr": 0.0003,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold2": {
+   "lr": 0.0001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold3": {
+   "lr": 3e-05,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold4": {
+   "lr": 0.0003,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold5": {
+   "lr": 0.0003,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  }
+ },
+ "mu": {
+  "fold1": {
+   "lr": 0.0003,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold2": {
+   "lr": 0.0001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold3": {
+   "lr": 0.0001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold4": {
+   "lr": 0.0001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  },
+  "fold5": {
+   "lr": 0.0001,
+   "weight_decay": 0.01,
+   "dropout": 0.3,
+   "focal_gamma": 2.0
+  }
+ }
+}
