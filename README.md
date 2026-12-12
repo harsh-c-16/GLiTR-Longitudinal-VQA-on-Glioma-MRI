@@ -1,4 +1,4 @@
-# GLiTR: Glioma Temporal Transformer
+# GLiTR: A Lightweight Model for Longitudinal Visual Question Answering on Glioma MRI
 
 A lightweight model that answers questions about tumor change from the **whole MRI series** of a glioma patient, with **no tumor
 segmentation as input**.
@@ -173,4 +173,4 @@ This is research code, not a clinical tool.
 - [3D ResNet-18](https://docs.pytorch.org/vision/stable/models/video_resnet.html) pre-trained on Kinetics-400 (Tran et al., 2018) and [MedicalNet](https://github.com/Tencent/MedicalNet) (Chen et al., 2019), encoder ablation
 - [LUMIERE](https://doi.org/10.6084/m9.figshare.c.5904905.v1) dataset (Suter et al., 2022)
 - [MU-Glioma-Post](https://doi.org/10.7937/7K9K-3C83) dataset, The Cancer Imaging Archive (Yaseen et al., 2025)
-- [MONAI](https://monai.io), [Hugging Face Transformers](https://github.com/huggingface/transformers), [Optuna](https://optuna.org) and [CatBoost](https://github.com/catboost/catboost) libraries
+- [MONAI](https://github.com/Project-MONAI/MONAI), [Hugging Face Transformers](https://github.com/huggingface/transformers), [Optuna](https://optuna.org) and [CatBoost](https://github.com/catboost/catboost) libraries
